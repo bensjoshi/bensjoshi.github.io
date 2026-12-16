@@ -32,7 +32,7 @@ A Computer Science graduate working day-to-day as an Assistant Data and Insights
 
 ## Operating Context
 
-- Landing page (`index.html`): name, a portrait locked to the name's height, and two doors: Software & Data, and Music.
+- Landing page (`index.html`): name and two links, Software & Data and Music. Nothing else.
 - Software & Data (`software/index.html`): intro, selected projects as expandable case studies (overview, architecture, technical highlights, what's next / what I'd improve), current experience, technical skills, about, contact.
 - Music (`music/index.html`): split hero with a booking form, about, bands (The Hoplites and previous bands), on-stage photos, qualifications, and a booking close. Its goal is a bandleader or booker emailing a date.
 - Visitors typically arrive via direct links (CV, LinkedIn, GitHub, social previews), so Open Graph metadata matters.
@@ -53,7 +53,7 @@ A Computer Science graduate working day-to-day as an Assistant Data and Insights
 
 ## Evidence on Hand
 
-- Photos: `images/landing-portrait.jpg` (landing, black-and-white backstage), `images/headshot.jpg` (studio, not currently used), `images/profile.jpg`, `images/music1-3.jpg` (on stage), `images/software.jpg`, `images/trombello.jpg`, `images/soundwave.jpg`, `images/og-image.jpg`.
+- Photos: `images/landing-portrait.jpg` (black-and-white backstage, not currently used), `images/headshot.jpg` (studio, not currently used), `images/profile.jpg`, `images/music1-3.jpg` (on stage), `images/software.jpg`, `images/trombello.jpg`, `images/soundwave.jpg`, `images/og-image.jpg`.
 - Six software/data case studies: Trombello, RoomSync, SoundWave, InstrumentIQ, TenantTrack, FutureFridges.
 - Education: BSc Computer Science (2:1), Nottingham Trent University, 2025.
 - Current role: Assistant Data and Insights Manager at a construction consultancy (Sheffield and London offices).
