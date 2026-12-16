@@ -76,14 +76,10 @@ components:
   button-primary-hover-music:
     backgroundColor: "{colors.red}"
     textColor: "{colors.ink}"
-  door-software:
-    backgroundColor: "{colors.blue}"
-    textColor: "{colors.paper}"
-    rounded: "{rounded.none}"
-  door-music:
-    backgroundColor: "{colors.red}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.none}"
+  landing-link-software:
+    textColor: "{colors.blue}"
+  landing-link-music:
+    textColor: "{colors.red}"
   field-software:
     backgroundColor: "{colors.blue}"
     textColor: "{colors.paper}"
@@ -110,9 +106,9 @@ components:
 
 The site is set like an International Style gig poster: an engineer's grid and a musician's rhythm in one system. One cool paper stock, black ink, heavy black rules, one grotesk family pushed across its width axis, flush-left ragged-right setting on a 12-column grid. Everything is printed, nothing floats: there are no cards, no radii, no shadows, no gradients.
 
-The site is one person with two rooms. The landing and Software & Data are printed on paper; Music is its own room, a dark photo-led stage (see **Music room** below) that shares only the spine. Each room owns one flat ink (ultramarine for Software & Data, signal red for Music) spent on the thing that matters in each viewport. The landing has no room ink of its own; it is paper and black, with both inks appearing only as the two doors.
+The site is one person with two rooms. The landing and Software & Data are printed on paper; Music is its own room, a dark photo-led stage (see **Music room** below) that shares only the spine. Each room owns one flat ink (ultramarine for Software & Data, signal red for Music) spent on the thing that matters in each viewport. The landing has no room ink of its own; it is paper and black, with both inks appearing only as the two links.
 
-Rhythm is carried by two geometric motifs drawn in the text colour of the band or field that carries them: a clock square wave for Software and a geometric side-on trombone for Music, whose slide moves across seven numbered slide-position ticks. They play once on load (the wave draws in; the slide sweeps out to position 7 and back) and advance on door hover. That is the system's one authored motion moment. The world deliberately rejects the dark editorial-serif portfolio and the white card-grid developer portfolio.
+Software carries one geometric motif, a clock square wave drawn in the text colour of its field, which draws in once on load. The landing has no motif, photo or animation. The world deliberately rejects the dark editorial-serif portfolio and the white card-grid developer portfolio.
 
 **Key Characteristics:**
 - Two-ink printing: room ink + black + paper, nothing else.
@@ -127,10 +123,10 @@ Rhythm is carried by two geometric motifs drawn in the text colour of the band o
 A printed two-ink palette: one neutral paper, one black with a softer grey for secondary text, and a single flat ink per room.
 
 ### Primary
-- **Ultramarine** (`blue`): the Software & Data room ink. Fills the Software door, hero colour field, close section, nav logo square, active underlines and focus rings on that page. Text on it is paper (7.48:1); never set ink on ultramarine (2.31:1). As text colour on paper it passes at any size (7.48:1).
+- **Ultramarine** (`blue`): the Software & Data room ink. Sets the Software link on the landing; fills the hero colour field, close section, nav logo square, active underlines and focus rings on that page. Text on it is paper (7.48:1); never set ink on ultramarine (2.31:1). As text colour on paper it passes at any size (7.48:1).
 
 ### Secondary
-- **Signal Red** (`red`): the Music room ink. Fills the Music door on the landing, and on the Music page the booking buttons, the close section and the nav logo square. Text on it is ink (4.66:1). Red on paper and paper on red are only ~3.7:1, so both are display-size only.
+- **Signal Red** (`red`): the Music room ink. Sets the Music link on the landing (display size), and on the Music page fills the booking buttons, the close section and the nav logo square. Text on it is ink (4.66:1). Red on paper and paper on red are only ~3.7:1, so both are display-size only.
 - **Signal Red, Text Cut** (`red-text`): the darker red used for any small red text on paper: meta labels, tag rows, hovered project names, external nav link (5.15:1). It is the Music room's `--room-text`; Software uses ultramarine for the same role.
 
 ### Neutral
@@ -140,7 +136,7 @@ A printed two-ink palette: one neutral paper, one black with a softer grey for s
 - **Hairline** (`hair`): slash separators between tags, case-study section dividers, inactive carousel dashes. Decorative only (1.43:1): never text.
 
 ### Named Rules
-**The Two-Ink Rule.** A page prints with its room ink, black and paper only. The landing is the one place both room inks meet, and only as the two doors. No gradients, tints, or third accent.
+**The Two-Ink Rule.** A page prints with its room ink, black and paper only. The landing is the one place both room inks meet, and only as the two links. No gradients, tints, or third accent.
 
 **The Room Variable Rule.** Components never name a room colour directly; they use the room roles (`--room` fill, `--room-text` small text on paper, `--on-room` text on the fill), switched by `body[data-room="software"|"music"]`. The landing defaults the room to ink.
 
@@ -152,20 +148,20 @@ A printed two-ink palette: one neutral paper, one black with a softer grey for s
 **Body Font:** Archivo (same family)
 **Label/Mono Font:** system monospace stack, for inline `code` only
 
-**Character:** One grotesk doing everything, with the width axis as the poster's voice: squeezed and heavy for the subpage hero lines, stretched and heavy for the landing name and the closing call. Body sets with stylistic set 01 enabled.
+**Character:** One grotesk doing everything, with the width axis as the poster's voice: squeezed and heavy for the subpage hero lines, stretched and heavy for the closing call. Body sets with stylistic set 01 enabled.
 
 ### Hierarchy
 - **Display, condensed** (800, clamp(3.6rem, 10.4vw, 10.5rem), 0.88, width 76%): subpage hero h1 over the left seven columns. Set in plain ink throughout: no highlighted word in the room ink.
-- **Display, expanded** (800, width 112%): the landing name (min(15.5vw, 30vh), line-height 0.84, -0.05em) and the colour-field close heading (clamp(3.4rem, 7.6vw, 8.5rem), 0.9, -0.045em).
+- **Display, expanded** (800, width 112%): the colour-field close heading (clamp(3.4rem, 7.6vw, 8.5rem), 0.9, -0.045em).
 - **Headline** (700, clamp(2.1rem, 3.6vw, 3.5rem), 0.98, -0.035em): section titles in the left four columns.
-- **Intermediate titles** (650, 1.5–2.5rem clamps, ~1.05–1.1, -0.025 to -0.03em): experience role, music cards, qualification titles, door labels. The ensemble name steps up to 800 at clamp(3rem, 7vw, 7rem).
+- **Intermediate titles** (650, 1.5–2.5rem clamps, ~1.05–1.1, -0.025 to -0.03em): experience role, music cards, qualification titles. The ensemble name steps up to 800 at clamp(3rem, 7vw, 7rem).
 - **Title** (650, 1.25rem, 1.2): project names in the tracklist.
 - **Lead** (400, clamp(1.2rem, 1.55vw, 1.45rem), 1.45–1.5): hero description, intro and about paragraphs, max 30–34em.
 - **Body** (400, 1.0625rem, 1.55): prose capped at 34–40em.
 - **Label** (600–700, 0.875rem, +0.01em, sentence case): poster info strip, case-study subheads, experience and ensemble meta, figcaptions, footer. Never uppercase, never tracked wide.
 
 ### Named Rules
-**The Width-Axis Rule.** Hero lines go condensed (76%); names and closing calls go expanded (112%). Everything else sets at normal width. Heavy weight (800) belongs to display only.
+**The Width-Axis Rule.** Hero lines go condensed (76%); closing calls go expanded (112%). Everything else sets at normal width. Heavy weight (800) belongs to display only.
 
 **The Sentence-Case Rule.** Labels are small, bold and sentence case. No tracked uppercase labels, no monospace labels.
 
@@ -174,12 +170,12 @@ A printed two-ink palette: one neutral paper, one black with a softer grey for s
 A 12-column grid (`repeat(12, minmax(0, 1fr))`) with fluid outer margin (`margin` token) and gutter (`gap` token). Settings are flush-left, ragged-right.
 
 - **Hero split:** content in columns 1–7, room colour field in columns 8–12 at full viewport height minus the nav.
-- **Landing:** a 100svh poster in two bands. The top band is the name (columns 1–8, "Ben" over "Joshi") beside a 4:5 head-and-shoulders crop of the backstage photo in black and white (`images/landing-portrait.jpg`), locked to the name: the portrait is exactly as tall as the name, its top on the cap line of "Ben" and its bottom on the baseline of "Joshi", with its right edge on the page margin. One size drives both (`--F`: the name fills the left eight columns, capped so the doors keep their minimum height on short screens), so the pair scales together. The second band is the two doors side by side as equal colour panels across the full width, which take any spare screen height. The doors lead; the portrait supports. On phones (≤640px) it is one column: the name, then the portrait as a full-width 3:2 crop, then the doors. The name, the portrait and the door labels share one left margin and the portrait and door symbols share one right margin, and the doors stretch to fill the screen.
+- **Landing:** a 100svh sheet of paper holding three lines of type and nothing else. "Ben Joshi" in ink sits at the top; "Software & Data" in ultramarine and "Music" in signal red sit at the foot. All three share one left margin, one size (clamp(2.25rem, 5.4vw, 5.5rem)) and one weight (700, normal width, -0.04em). The layout is the same at every screen size.
 - **Sections:** heading in columns 1–4, content in 5–12. Wide sections put the heading in 1–5, a lead in 7–12, and the body full width below. Vertical padding is the `section-y` clamp.
 - **Tracklist:** a fixed four-column row (name 3.2fr, description 5fr, stack 2.6fr, 44px toggle). Expanded case studies reuse the same columns, with subheads in column 1 and prose in 2–3.
 - **Close:** heading and note in columns 1–7, contact links stacked in 8–12, bottom-aligned.
 
-**Responsive.** At 1100px sections stack to full width and the tracklist drops to three columns. At 860px the nav becomes static (sticky on desktop only), the hero field and landing portrait stack below the text, meta labels (experience, ensemble) move after their headings, and two-up grids go single column. At 560px skills go single column, door motifs cap at 240px, and carousel dots hide behind the counter.
+**Responsive.** At 1100px sections stack to full width and the tracklist drops to three columns. At 860px the nav becomes static (sticky on desktop only), the hero field stacks below the text, meta labels (experience, ensemble) move after their headings, and two-up grids go single column. At 560px skills go single column, and carousel dots hide behind the counter.
 
 **The Rule Hierarchy Rule.** 3px black rules separate sections, the nav, footer, tracklist edges and carousel bar; 1px black rules separate items within a section (projects, experience, skill groups, cards, the poster info strip); hairline rules separate subsections inside an open case study. Rules carry the structure that cards would carry elsewhere.
 
@@ -206,21 +202,20 @@ Every edge is square (0px radius) by default and by declaration. Form comes from
 - Links: 0.9375rem, 500, graphite at rest; hover and active go to ink with a 2px room-ink underline that wipes in from the left over 300ms. The cross-room link uses the room text colour.
 - Mobile (≤860px): static, logo above a wrapping row of links.
 
-### Doors (landing signature)
-Two equal colour panels side by side across the full width (stacked on phones), one per room: label (650, clamp(2rem, 3.4vw, 3.5rem)) with arrow at the top-left, the room's motif at the bottom-right (max 340px wide, 96px tall). Both motifs share the panel's right edge; the trombone cannot sit flush under the label because its slide needs spare room to its left to swing. They wipe in from the left on load (Music 120ms behind). Hover advances the motif and nudges the arrow. Focus is a 3px inset outline in the band's text colour.
+### Landing links (landing signature)
+The two ways in, set as text at the same size as the name, each in its room's ink. Hover and focus bring in an underline in the same ink over 200ms; focus adds the 3px ink outline. No arrows, panels or load animation.
 
 ### Colour Field (subpage signature)
 The right five hero columns filled with the room ink. Holds a photo printed as a true two-colour duotone by an inline SVG gradient-map filter (`filter: url(#duotone)`: desaturate, then map shadows to `--ink`, midtones to the room ink and highlights to `--paper`; each page defines `#duotone` with its own room ink), an optional 1.2rem caption, and the room motif drawn below in `--on-room`. It wipes in from the right on load.
 
 ### Motifs
-- **Square wave (Software):** 10px stroke, miter joins, butt caps; draws in over 1400ms after 350ms; door hover shifts it half a period (60px).
-- **Trombone (Music):** a flat, geometric side-on trombone in 8px ink strokes with square corners: a curved bell flare, the bell tube, and the slide below it. The outer slide (`.slide-outer`) is the only moving part. On subpages, 3px ticks numbered 1–7 (11px tabular figures) sit under the slide at the real slide-position spacing. On load the slide sweeps out to position 7 and back (1.8s, `animation-fill-mode: backwards` so hover still works afterwards), and door hover extends it to position 6.
+- **Square wave (Software):** 10px stroke, miter joins, butt caps; draws in over 1400ms after 350ms.
 
 ### Tracklist (projects)
 A `<details>` list between 3px rules, rows split by 1px ink rules. A 32px square toggle with a 2px ink border draws a plus that rotates to a minus when open. Hover and open state turn the name to room text and fill the toggle with the room ink. Case studies fade down 6px over 500ms. List bullets are 10px room-ink dashes.
 
 ### Poster Info Strip
-A small bold label line bounded by a 1px ink rule, carrying identifying text only (the room's subjects). It sits at the foot of the subpage hero. The landing has no strip: the name is the first thing on the page.
+A small bold label line bounded by a 1px ink rule, carrying identifying text only (the room's subjects). It sits at the foot of the subpage hero. The landing has no strip.
 
 ### Carousel
 Full-width ink track with crossfading slides (600ms), then a bar with a tabular counter, 36px x 4px dash indicators (hair at rest, graphite on hover, room ink when active), and 48px square ink buttons that take the room ink on hover. Closed by a 3px ink rule.
@@ -251,7 +246,7 @@ A full-bleed room-ink section with a 3px ink top rule, expanded display heading,
 
 **Booking form.** Date (native date input) and "Band or venue", then a signal **Book me** button. A small inline script turns it into a pre-filled email (subject and opening line); without script it falls back to a plain `mailto:`. A note under it says it opens an email.
 
-**Motion.** One authored moment: the hero photo opens with a right-to-left `clip-path` wipe and a slight settle (1100ms), disabled under reduced motion. Buttons and arrows keep the shared hover nudges. No carousel and no trombone motif on this page; the motif lives on the landing door.
+**Motion.** One authored moment: the hero photo opens with a right-to-left `clip-path` wipe and a slight settle (1100ms), disabled under reduced motion. Buttons and arrows keep the shared hover nudges. No carousel and no motif on this page.
 
 **Later.** When live video exists, a video panel replaces the solo photo in the hero.
 
@@ -266,7 +261,7 @@ A full-bleed room-ink section with a 3px ink top rule, expanded display heading,
 - **Do** separate sections with 3px ink rules, items with 1px ink rules, and case-study subsections with hairlines.
 - **Do** set hero lines condensed (width 76%) and names and closing calls expanded (width 112%), both at 800.
 - **Do** print photos on a colour field as true two-colour duotones (ink, room ink, paper) via the `#duotone` SVG filter. Never multiply a photo onto the field, because that floods the highlights and hides the subject.
-- **Do** keep the square wave for Software and the sliding trombone for Music, played once on load and advanced on door hover; disable all of it under reduced motion. On subpages the motif appears only on Software; Music uses its photo reveal instead.
+- **Do** keep the square wave for Software, played once on load and disabled under reduced motion; Music uses its photo reveal instead.
 - **Do** put meta labels (dates, "Current") beside headings on desktop and after them on mobile.
 
 ### Don't:
@@ -276,4 +271,4 @@ A full-bleed room-ink section with a 3px ink top rule, expanded display heading,
 - **Don't** add eyebrows, kickers or section numbers above headings; a heading stands alone.
 - **Don't** add tracked uppercase or monospace labels; labels are bold sentence case.
 - **Don't** introduce a second typeface; Archivo's width axis supplies the contrast.
-- **Don't** add motion beyond the load wipes, motif draw-in, door advance, case-study open and the Music hero photo reveal.
+- **Don't** add motion beyond the load wipes, motif draw-in, case-study open and the Music hero photo reveal.
