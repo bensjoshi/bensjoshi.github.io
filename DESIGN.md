@@ -170,7 +170,7 @@ A printed two-ink palette: one neutral paper, one black with a softer grey for s
 A 12-column grid (`repeat(12, minmax(0, 1fr))`) with fluid outer margin (`margin` token) and gutter (`gap` token). Settings are flush-left, ragged-right.
 
 - **Hero split:** content in columns 1–7, room colour field in columns 8–12 at full viewport height minus the nav.
-- **Landing:** a 100svh sheet of paper holding three lines of type and nothing else. "Ben Joshi" in ink sits at the top; "Software & Data" in ultramarine and "Music" in signal red sit at the foot. All three share one left margin, one size (clamp(2.25rem, 5.4vw, 5.5rem)) and one weight (700, normal width, -0.04em). The layout is the same at every screen size.
+- **Landing:** a 100svh sheet of paper holding three lines of type and nothing else. "Ben Joshi" in ink, then "Software" in ultramarine and "Music" in signal red, as one group centred on the screen in both directions with a 0.4em gap under the name. The text is left-aligned: all three share one left margin, one size (clamp(2.25rem, 5.4vw, 5.5rem)) and one weight (700, normal width, -0.04em). The layout is the same at every screen size.
 - **Sections:** heading in columns 1–4, content in 5–12. Wide sections put the heading in 1–5, a lead in 7–12, and the body full width below. Vertical padding is the `section-y` clamp.
 - **Tracklist:** a fixed four-column row (name 3.2fr, description 5fr, stack 2.6fr, 44px toggle). Expanded case studies reuse the same columns, with subheads in column 1 and prose in 2–3.
 - **Close:** heading and note in columns 1–7, contact links stacked in 8–12, bottom-aligned.

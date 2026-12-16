@@ -879,16 +879,14 @@ code {
    LANDING
    ========================= */
 
-/* One type size throughout: the name at the top, the two ways in at the foot,
-   each in its room's ink. Nothing else. */
+/* One type size throughout: the name, then the two ways in, each in its room's
+   ink. One left-aligned group in the middle of the screen. Nothing else. */
 .landing {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 48px;
+  display: grid;
+  place-content: center;
   min-height: 100vh;
   min-height: 100svh;
-  padding: clamp(20px, 3vw, 44px) var(--m);
+  padding: 24px var(--m);
   font-size: clamp(2.25rem, 5.4vw, 5.5rem);
   font-weight: 700;
   line-height: 1.1;
@@ -896,6 +894,7 @@ code {
 }
 
 .landing h1 {
+  margin-bottom: 0.4em;
   font: inherit;
 }
 
